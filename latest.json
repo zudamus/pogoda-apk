@@ -1,7 +1,7 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.1.0",
-    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.1.0.apk",
-    "sha256":  "bdcc58468663fa3753a229aa0f769dc4fae4ea2eed6b858d5056d1858a4674a8",
-    "changelog":  "Neu: Self-Update - die App erkennt neuere Versionen automatisch und installiert sie direkt vom Handy (ein Tippen im System-Installer)."
+    "versionCode":  3,
+    "versionName":  "1.2.0",
+    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.2.0.apk",
+    "sha256":  "49d8e779a88eb573a85c6bf3499e7c0daeed783583151c3b59d29cae5b68a95f",
+    "changelog":  "Widget neu geschnitten: schmale 3x1-Leiste statt hohem Kasten - passt jetzt genau auf eine Zellenhoehe"
 }
