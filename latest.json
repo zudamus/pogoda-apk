@@ -1,1 +1,7 @@
-{"versionCode": 1, "versionName": "1.0.0", "apkUrl": "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.0.0.apk", "sha256": "fabce3c64bfa3bb5d6a06ee1f097c2ab8630bc8aa99f103d7c20c3585220c740", "changelog": "Erstes öffentliches Release: 48-h-Prognose für Speyer, DWD-Warnungen, Widget, Auto-Update, Pogoda-Branding."}
+{
+    "versionCode":  2,
+    "versionName":  "1.1.0",
+    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.1.0.apk",
+    "sha256":  "bdcc58468663fa3753a229aa0f769dc4fae4ea2eed6b858d5056d1858a4674a8",
+    "changelog":  "Neu: Self-Update - die App erkennt neuere Versionen automatisch und installiert sie direkt vom Handy (ein Tippen im System-Installer)."
+}
