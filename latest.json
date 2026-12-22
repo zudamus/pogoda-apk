@@ -1,7 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2.0",
-    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.2.0.apk",
-    "sha256":  "49d8e779a88eb573a85c6bf3499e7c0daeed783583151c3b59d29cae5b68a95f",
-    "changelog":  "Widget neu geschnitten: schmale 3x1-Leiste statt hohem Kasten - passt jetzt genau auf eine Zellenhoehe"
+    "versionCode":  4,
+    "versionName":  "1.2.1",
+    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.2.1.apk",
+    "sha256":  "7e7f1bc0ad1bc42e7ad48d7fba7a9963876cfe9236d63b6c27d41ae6910ebc44",
+    "changelog":  "Update-Check gehaertet: prueft jetzt auch beim Zurueckkommen in die App; Fehler werden als Hinweis-Banner angezeigt"
 }
