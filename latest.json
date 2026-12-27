@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.5.0.apk",
-    "sha256":  "8112a2825dbbfb6b055d27c36f42bc36275366b4ce3e8c079fe79e7083115ae2",
-    "changelog":  "Neues Widget im App-Design: zeigt je nach Größe Stunden, Regenrisiko und Tage, Warnungen in Stufenfarben"
+    "versionCode":  9,
+    "versionName":  "1.5.1",
+    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.5.1.apk",
+    "sha256":  "52b9850fb1ccdc3bdcce3d9f513eeacc58f14ba3fd43063d91cf39e0fe99ed54",
+    "changelog":  "Vier Widget-Größen zur Auswahl (2×1, 4×1, 4×2, 4×3), einheitliche Höchst- und Tiefstwerte für heute"
 }
