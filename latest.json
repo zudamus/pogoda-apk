@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.4.0",
-    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.4.0.apk",
-    "sha256":  "ec1ce1f07785e5250bbe23e1e211c155df75c832abe5adea65bd5977cd28a178",
-    "changelog":  "Neues Design mit Wetterhintergrund, 48-Stunden-Kurve, 7-Tage-Vorhersage und Warnungen in Stufenfarben"
+    "versionCode":  8,
+    "versionName":  "1.5.0",
+    "apkUrl":  "https://raw.githubusercontent.com/zudamus/pogoda-apk/main/pogoda-1.5.0.apk",
+    "sha256":  "8112a2825dbbfb6b055d27c36f42bc36275366b4ce3e8c079fe79e7083115ae2",
+    "changelog":  "Neues Widget im App-Design: zeigt je nach Größe Stunden, Regenrisiko und Tage, Warnungen in Stufenfarben"
 }
